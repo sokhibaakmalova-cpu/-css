@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Изучаем CSS</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      padding: 22px 12px 40px;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #333;
+      background: linear-gradient(to right, #f0f8ff, #e6f7ff);
+    }
+
+    h1 {
+      margin-bottom: 26px;
+      text-align: center;
+      font-size: 24px;
+      line-height: 28px;
+      color: #007bff;
+      text-decoration: underline;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.15);
+    }
+
+    .card {
+      max-width: 728px;
+      margin: 0 auto;
+      padding: 32px 18px 26px 49px;
+      background: #fff;
+      border: 2px solid #007bff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      /* выравнивает заголовок по центру всей карточки */
+      margin: 0 0 14px -31px;
+      text-align: center;
+      font-size: 16.5px;
+      line-height: 20px;
+    }
+
+    ul {
+      list-style: none;
+    }
+
+    li {
+      position: relative;
+      min-height: 31px;
+      margin-bottom: 6.33px;
+      padding: 5px 8px 5px 25px;
+      font-size: 13.4px;
+      line-height: 19px;
+      border: 1px solid;
+      border-radius: 6px;
+    }
+
+    /* квадратный маркер */
+    li::before {
+      content: "";
+      position: absolute;
+      left: 7px;
+      top: 13px;
+      width: 4px;
+      height: 4px;
+      background: #333;
+    }
+
+    code {
+      font-family: Consolas, Menlo, "DejaVu Sans Mono", monospace;
+      font-size: 13.6px;
+    }
+
+    li:nth-child(1)  { background: #ffcccc; border-color: #e69999; }
+    li:nth-child(2)  { background: #ccffcc; border-color: #88dd88; }
+    li:nth-child(3)  { background: #ccccff; border-color: #7f7fd0; }
+    li:nth-child(4)  { background: #ffffcc; border-color: #dddd88; }
+    li:nth-child(5)  { background: #ffccff; border-color: #dd88dd; }
+    li:nth-child(6)  { background: #ccffff; border-color: #88d5d5; }
+    li:nth-child(7)  { background: #ff9966; border-color: #cc5522; }
+    li:nth-child(8)  { background: #99ff99; border-color: #33aa33; }
+    li:nth-child(9)  { background: #6699ff; border-color: #2250bb; }
+    li:nth-child(10) { background: #ff6699; border-color: #cc2255; }
+  </style>
+</head>
+<body>
+  <h1>Изучаем CSS</h1>
+
+  <div class="card">
+    <h2>Свойства CSS:</h2>
+    <ul>
+      <li><b>Цвет</b>: <code>color</code> - устанавливает цвет текста.</li>
+      <li><b>Фон</b>: <code>background-color</code> - устанавливает цвет фона.</li>
+      <li><b>Размер</b>: <code>width, height</code> - устанавливает ширину и высоту элемента.</li>
+      <li><b>Текст</b>: <code>text-align</code> - выравнивает текст по центру, слева или справа.</li>
+      <li><b>Границы</b>: <code>border</code> - добавляет границы к элементу.</li>
+      <li><b>Скругление</b>: <code>border-radius</code> - делает углы элемента округлыми.</li>
+      <li><b>Списки</b>: <code>list-style</code> - изменяет маркеры списка.</li>
+      <li><b>Анимация</b>: <code>transform, transition</code> - добавляет движения и изменения.</li>
+      <li><b>Flexbox</b>: <code>display: flex, justify-content, align-items</code> - располагает элементы гибко.</li>
+      <li><b>Grid</b>: <code>display: grid, grid-template-columns</code> - создает сеточное расположение.</li>
+    </ul>
+  </div>
+</body>
+</html>
